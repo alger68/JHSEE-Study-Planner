@@ -32,7 +32,7 @@ try:
   check('homepage links to free resources',page.locator('#main a[href="#/resources"]').count()==1)
   page.screenshot(path=str(out/'home-desktop.png'))
   go('#/resources')
-  check('resource route renders 29 cards',page.locator('[data-resource-id]').count()==29)
+  check('resource route renders 75 cards',page.locator('[data-resource-id]').count()==75)
   check('resources retain completion distinction','外部連結不計入教材完成率' in page.locator('#main').inner_text())
   check('external anchors are HTTPS and rel-protected',page.locator('[data-resource-id] a').evaluate_all('(es)=>es.every(e=>e.hasAttribute("data-free-chapter") ? e.getAttribute("href").startsWith("#/atlas?")&&!e.target : e.href.startsWith("https://")&&e.target==="_blank"&&e.rel.includes("noopener")&&e.rel.includes("noreferrer"))'))
   check('no external media auto-embedded',page.locator('iframe,video').count()==0)

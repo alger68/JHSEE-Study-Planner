@@ -15,7 +15,7 @@ test('English continuation preserves all 169 live units and restores the 22 unpu
  A.equal(D.units.length,191);A.equal(D.units.reduce((n,u)=>n+u.quiz.length,0),1120);
  for(const old of base.units)A.deepEqual(D.units.find(u=>u.id===old.id),old);
  for(const g of [7,8,9]){const c=D.atlas.courses.find(c=>c.id===`115-1-${g}-english`);A.equal(c.readySections,c.sections.length);}
- A.equal(D.freeResources.resources.length,29);A.equal(D.atlas.adoptionPolicy.currentYearReplacement,false);
+ A.equal(D.freeResources.resources.length,75);A.equal(D.atlas.adoptionPolicy.currentYearReplacement,false);
 });
 test('reading guidance is linked but never counted as completed chapter teaching',()=>{
  const D=moduleAPI().enrich(structuredClone(base),{rows:[sample('reading-guide')]});

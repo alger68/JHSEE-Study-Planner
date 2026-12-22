@@ -32,5 +32,5 @@ function build(input){
  for(const s of h.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g))new vm.Script(s[1]);
  return h;
 }
-if(require.main===module){const[i,o]=process.argv.slice(2);if(!i||!o)throw Error('Usage: node build-free.cjs original.html output.html');const h=build(fs.readFileSync(i,'utf8'));fs.mkdirSync(path.dirname(path.resolve(o)),{recursive:true});fs.writeFileSync(o,h);console.log('Built V1.9.0: 169 local units, 988 fixed questions; 146 school-source documents + 29 external links. Prepared build only; no deployment implied.');}
+if(require.main===module){const[i,o]=process.argv.slice(2);if(!i||!o)throw Error('Usage: node build-free.cjs original.html output.html');const h=build(fs.readFileSync(i,'utf8'));fs.mkdirSync(path.dirname(path.resolve(o)),{recursive:true});fs.writeFileSync(o,h);console.log('Built V1.9.0: 169 local units, 988 fixed questions; 146 school-source documents + 75 external links. Prepared build only; no deployment implied.');}
 module.exports={build};

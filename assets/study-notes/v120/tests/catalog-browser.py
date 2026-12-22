@@ -26,7 +26,7 @@ try:
         data = page.evaluate('STUDY_DATA')
         completion = data['catalogCompletion']
         check('V2 release has every verified section bound', data['appVersion'] == '2.0.0' and completion['locatedSections'] == 697 and completion['pendingSections'] == 0 and completion['untranscribedCourses'] == 0)
-        check('original guides and external links remain', len(data['units']) == 759 and len(data['freeResources']['resources']) == 29)
+        check('original guides and external links remain', len(data['units']) == 759 and len(data['freeResources']['resources']) == 75)
         check('homepage shows navigation and honest completion labels', page.locator('.home-welcome').count() == 1 and page.locator('[data-unit-card]').count() == 0 and '閱讀導引' in page.locator('.home-meta').inner_text())
         page.screenshot(path=str(out/'home-desktop.png'))
         courses = data['atlas']['courses']

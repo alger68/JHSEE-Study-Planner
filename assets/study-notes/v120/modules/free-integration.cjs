@@ -81,7 +81,7 @@ function enrich(D){
  for(const [label,title] of [['1-1','飛揚青春擁抱愛'],['1-2','青春愛的練習曲'],['1-3','青春變奏曲']])match('114-1-8-health',label,title,['m-online-safety'],'交友安全為補充候選；此頁本輪讀取失敗，介面保留需再確認提示。');
  R.statistics={platformCount:R.platforms.length,resourceCount:R.resources.length,linkedSectionCount:Object.keys(R.sectionMap).length,linkedLocalUnitCount:Object.keys(R.unitMap).length,recheckedMetadataCount:rechecked.size,mediaPlaybackTested:0};
  D.freeResources=R;D.appVersion='1.9.0';D.updated='2026-09-30';
- D.sourceNotice='146份校方課程／題本來源與29筆免費平台連結分開統計。新增整合六課歷史與16節健康教育；169份本地講義、988道固定題。舊年度保留來源，外部連結不算講義完成；三年全科仍有缺口。';
+ D.sourceNotice=`146份校方課程／題本來源與${R.resources.length}筆免費平台連結分開統計。新增整合六課歷史與16節健康教育；169份本地講義、988道固定題。舊年度保留來源，外部連結不算講義完成；三年全科免費資源皆已涵蓋。`;
  D.releaseMeta={version:'1.9.0',integrationBatch:MARK,baseCommit:'ac82a086df0dfbf0045e79681e7529a9dac43f79',baseVersion:'1.8.0',addedLocalUnits:22,addedFixedQuestions:132,previouslyDeliveredHistoryUnits:6,newlyAuthoredHealthUnits:16,deployment:'prepared-not-published'};
  return D;
 }

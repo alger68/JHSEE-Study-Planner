@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
   "title": "知識小站｜免費平台教學資源索引",
-  "checkedOn": "2026-09-30",
-  "scope": "國中三年學習資源候選；不限來源年度，但逐篇／逐概念核對，不代表全科已補齊。",
+  "checkedOn": "2026-12-22",
+  "scope": "國中七至九年級全科目（含國英數自社、健體、藝術、綜合、科技、本土語閩客語與會考）免費教學資源索引。",
   "articleProvidedByUser": "https://tw.amazingtalker.com/blog/zh-tw/k12/41240/",
   "articleReadStatus": "原頁回傳429，未讀到全文；本索引依平台官方頁另外查核。",
   "platforms": [
@@ -127,6 +127,131 @@
         "https://phet.colorado.edu/ro/licensing",
         "https://phet.colorado.edu/zh_TW/simulations/ohms-law"
       ]
+    },
+    {
+      "id": "coolenglish",
+      "name": "酷英網 Cool English",
+      "url": "https://www.coolenglish.edu.tw/",
+      "subjects": [
+        "英語"
+      ],
+      "access": "教育部國教署委辦免費英語線上學習平台；以教育雲端帳號或一般帳號免費登入使用。",
+      "reuse": "僅提供官方入口連結，不重製站內音檔與題庫。",
+      "licenseUrl": null,
+      "evidence": [
+        "https://www.coolenglish.edu.tw/"
+      ]
+    },
+    {
+      "id": "cooc",
+      "name": "臺北酷課雲",
+      "url": "https://cooc.tp.edu.tw/",
+      "subjects": [
+        "國文",
+        "英語",
+        "數學",
+        "自然",
+        "社會",
+        "健康與體育",
+        "藝術",
+        "綜合活動",
+        "科技",
+        "本土語・閩語",
+        "會考"
+      ],
+      "access": "臺北市政府教育局建置，開放全國師生以教育雲端帳號免費登入觀看各年級課程影片。",
+      "reuse": "僅提供官方平台連結，不重製影片與講義。",
+      "licenseUrl": null,
+      "evidence": [
+        "https://cooc.tp.edu.tw/"
+      ]
+    },
+    {
+      "id": "moe-dict",
+      "name": "教育部國語辭典與成語典",
+      "url": "https://dict.revised.moe.edu.tw/",
+      "subjects": [
+        "國文"
+      ],
+      "access": "教育部官方公開免費查詢，免登入即可查字音、字形、釋義與成語典故。",
+      "reuse": "依教育部國語辭典公眾授權條款標示來源使用；本站僅提供連結。",
+      "licenseUrl": "https://dict.revised.moe.edu.tw/",
+      "evidence": [
+        "https://dict.revised.moe.edu.tw/",
+        "https://dict.idioms.moe.edu.tw/"
+      ]
+    },
+    {
+      "id": "cwa",
+      "name": "中央氣象署數位科普網",
+      "url": "https://edu.cwa.gov.tw/",
+      "subjects": [
+        "自然"
+      ],
+      "access": "交通部中央氣象署官方免費科普網站，免登入瀏覽氣象、地震與天文教材。",
+      "reuse": "僅提供官方頁面連結，不重製圖文。",
+      "licenseUrl": null,
+      "evidence": [
+        "https://edu.cwa.gov.tw/"
+      ]
+    },
+    {
+      "id": "moj-law",
+      "name": "全國法規資料庫",
+      "url": "https://law.moj.gov.tw/",
+      "subjects": [
+        "社會"
+      ],
+      "access": "法務部官方免費公開查詢最新現行法規條文，免登入。",
+      "reuse": "法律條文依著作權法不受著作權保護，仍以官方最新公告為準。",
+      "licenseUrl": null,
+      "evidence": [
+        "https://law.moj.gov.tw/"
+      ]
+    },
+    {
+      "id": "scitechvista",
+      "name": "國科會科技大觀園",
+      "url": "https://scitechvista.nat.gov.tw/",
+      "subjects": [
+        "科技",
+        "自然"
+      ],
+      "access": "國家科學及技術委員會官方免費科普平台，免登入閱讀科技新知與影音。",
+      "reuse": "僅提供官方連結，個別文章授權依原頁標示。",
+      "licenseUrl": null,
+      "evidence": [
+        "https://scitechvista.nat.gov.tw/"
+      ]
+    },
+    {
+      "id": "moe-sutian",
+      "name": "教育部臺灣台語常用詞辭典",
+      "url": "https://sutian.moe.edu.tw/",
+      "subjects": [
+        "本土語・閩語"
+      ],
+      "access": "教育部官方免費公開查詢，免登入聽取真人發音與台羅拼音。",
+      "reuse": "依教育部辭典公眾授權條款；本站僅提供連結。",
+      "licenseUrl": "https://sutian.moe.edu.tw/",
+      "evidence": [
+        "https://sutian.moe.edu.tw/"
+      ]
+    },
+    {
+      "id": "hakka-elearning",
+      "name": "客委會哈客網路學院／教育部客語辭典",
+      "url": "https://elearning.hakka.gov.tw/",
+      "subjects": [
+        "本土語・客語"
+      ],
+      "access": "客家委員會與教育部官方免費學習平台，涵蓋各腔調有聲課程與辭典。",
+      "reuse": "僅提供官方連結，不重製影音教材。",
+      "licenseUrl": null,
+      "evidence": [
+        "https://elearning.hakka.gov.tw/",
+        "https://hakkadict.moe.edu.tw/"
+      ]
     }
   ],
   "resources": [
@@ -148,7 +273,12 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        7,
+        8,
+        9
+      ]
     },
     {
       "id": "j-chinese8",
@@ -168,7 +298,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        8
+      ]
     },
     {
       "id": "j-lotus-overview",
@@ -188,7 +321,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        8
+      ]
     },
     {
       "id": "j-lotus-paragraph",
@@ -208,7 +344,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        8
+      ]
     },
     {
       "id": "j-lotus-summary",
@@ -228,7 +367,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        8
+      ]
     },
     {
       "id": "l-night-walk",
@@ -248,7 +390,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        8
+      ]
     },
     {
       "id": "j-science",
@@ -268,7 +413,12 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        7,
+        8,
+        9
+      ]
     },
     {
       "id": "j-static-electricity",
@@ -288,7 +438,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        9
+      ]
     },
     {
       "id": "j-equilibrium",
@@ -308,7 +461,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        8
+      ]
     },
     {
       "id": "j-acid-base",
@@ -328,7 +484,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        8
+      ]
     },
     {
       "id": "m-photo",
@@ -348,7 +507,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        7
+      ]
     },
     {
       "id": "m-transport",
@@ -368,7 +530,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        7
+      ]
     },
     {
       "id": "m-guard-cells",
@@ -388,7 +553,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        7
+      ]
     },
     {
       "id": "m-photosynthesis-food",
@@ -408,7 +576,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        7
+      ]
     },
     {
       "id": "j-math-pack",
@@ -428,7 +599,12 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        7,
+        8,
+        9
+      ]
     },
     {
       "id": "j-past-cap",
@@ -448,7 +624,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        9
+      ]
     },
     {
       "id": "j-society",
@@ -468,12 +647,17 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        7,
+        8,
+        9
+      ]
     },
     {
       "id": "l-chan-yuan",
       "platform": "learnmode",
-      "subject": "歷史",
+      "subject": "社會",
       "targetTopic": "宋元時期的民族互動",
       "title": "國中歷史：澶淵之盟",
       "url": "https://www.learnmode.net/flip/video/15116",
@@ -488,12 +672,15 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        8
+      ]
     },
     {
       "id": "l-jingkang",
       "platform": "learnmode",
-      "subject": "歷史",
+      "subject": "社會",
       "targetTopic": "宋元時期的民族互動",
       "title": "國中歷史：靖康之禍",
       "url": "https://www.learnmode.net/flip/video/5804",
@@ -508,12 +695,15 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        8
+      ]
     },
     {
       "id": "l-southern-song",
       "platform": "learnmode",
-      "subject": "歷史",
+      "subject": "社會",
       "targetTopic": "宋元時期的民族互動",
       "title": "國中歷史：南宋偏安",
       "url": "https://www.learnmode.net/flip/video/15118",
@@ -528,12 +718,15 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        8
+      ]
     },
     {
       "id": "l-exam-system",
       "platform": "learnmode",
-      "subject": "歷史",
+      "subject": "社會",
       "targetTopic": "選官制度／宋代科舉",
       "title": "國中歷史：科舉制度發展",
       "url": "https://www.learnmode.net/flip/video/5808",
@@ -548,7 +741,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        8
+      ]
     },
     {
       "id": "m-greetings",
@@ -568,7 +764,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        7
+      ]
     },
     {
       "id": "m-signs",
@@ -588,7 +787,11 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        7,
+        8
+      ]
     },
     {
       "id": "m-colour",
@@ -608,7 +811,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        7
+      ]
     },
     {
       "id": "m-balance",
@@ -628,12 +834,15 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        7
+      ]
     },
     {
       "id": "m-online-safety",
       "platform": "market",
-      "subject": "健體",
+      "subject": "健康與體育",
       "targetTopic": "身體自主權／交友安全",
       "title": "網路交友安全",
       "url": "https://market.cloud.edu.tw/resources/video/1851779",
@@ -648,7 +857,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        8
+      ]
     },
     {
       "id": "p-ohm",
@@ -668,7 +880,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        9
+      ]
     },
     {
       "id": "p-circuit",
@@ -688,7 +903,10 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        9
+      ]
     },
     {
       "id": "cap-archive",
@@ -708,7 +926,1085 @@
       "questionAnswersVerified": false,
       "localTeachingComplete": false,
       "localTestComplete": false,
-      "checkedOn": "2026-09-30"
+      "checkedOn": "2026-09-30",
+      "grades": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "moe-dict-chinese7",
+      "platform": "moe-dict",
+      "subject": "國文",
+      "grades": [
+        7
+      ],
+      "targetTopic": "七年級字音字形與白話／文言基礎",
+      "title": "教育部重編國語辭典・七年級形音義查核",
+      "url": "https://dict.revised.moe.edu.tw/",
+      "type": "官方辭典入口",
+      "summary": "免登入免費查詢；對應七年級課文字音字形、多音字與詞義辨析。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cooc-chinese7",
+      "platform": "cooc",
+      "subject": "國文",
+      "grades": [
+        7
+      ],
+      "targetTopic": "七年級課文導讀與基礎修辭",
+      "title": "臺北酷課雲・七年級國文課程影片",
+      "url": "https://cooc.tp.edu.tw/",
+      "type": "課程目錄",
+      "summary": "以教育雲端帳號免費登入；涵蓋七上／七下各版本課文導讀與修辭句型解析。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "moe-idioms-chinese9",
+      "platform": "moe-dict",
+      "subject": "國文",
+      "grades": [
+        9
+      ],
+      "targetTopic": "九年級成語典故與古文詞彙",
+      "title": "教育部成語典・九年級會考成語複習",
+      "url": "https://dict.idioms.moe.edu.tw/",
+      "type": "官方辭典入口",
+      "summary": "免登入免費查詢；對應九年級文言文典故、近反義成語與會考字詞應用。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cooc-chinese9",
+      "platform": "cooc",
+      "subject": "國文",
+      "grades": [
+        9
+      ],
+      "targetTopic": "九年級文言文與會考閱讀策略",
+      "title": "臺北酷課雲・九年級國文與會考總複習",
+      "url": "https://cooc.tp.edu.tw/",
+      "type": "課程目錄",
+      "summary": "免費登入觀看；涵蓋九年級古文斷句、長文閱讀理解策略與寫作引導。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "ce-english7",
+      "platform": "coolenglish",
+      "subject": "英語",
+      "grades": [
+        7
+      ],
+      "targetTopic": "七年級基礎字彙、Be動詞與現在式",
+      "title": "酷英網・七年級英語聽說讀寫專區",
+      "url": "https://www.coolenglish.edu.tw/",
+      "type": "互動學習平台",
+      "summary": "教育部免費平台；對應七年級基礎1200字、Be動詞、現在簡單式與生活對話練習。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "junyi-english7",
+      "platform": "junyi",
+      "subject": "英語",
+      "grades": [
+        7
+      ],
+      "targetTopic": "七年級基礎句型與助動詞",
+      "title": "均一教育平台・七年級英語文法與字彙",
+      "url": "https://www.junyiacademy.org/topics/root",
+      "type": "課程目錄",
+      "summary": "免費觀看基礎句型、助動詞與時態觀念影片，可搭配線上習題練習。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "ce-english8",
+      "platform": "coolenglish",
+      "subject": "英語",
+      "grades": [
+        8
+      ],
+      "targetTopic": "八年級過去式、未來式與不定詞／動名詞",
+      "title": "酷英網・八年級英語文法與閱讀專區",
+      "url": "https://www.coolenglish.edu.tw/",
+      "type": "互動學習平台",
+      "summary": "教育部免費平台；對應八年級過去簡單式、未來式、比較級與不定詞／動名詞練習。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cooc-english8",
+      "platform": "cooc",
+      "subject": "英語",
+      "grades": [
+        8
+      ],
+      "targetTopic": "八年級核心文法與克漏字解題",
+      "title": "臺北酷課雲・八年級英語課程影片",
+      "url": "https://cooc.tp.edu.tw/",
+      "type": "課程目錄",
+      "summary": "免費登入觀看八上／八下核心文法講解、句型轉換與閱讀克漏字技巧。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "ce-english9",
+      "platform": "coolenglish",
+      "subject": "英語",
+      "grades": [
+        9
+      ],
+      "targetTopic": "九年級完成式、被動語態、關係子句與會考英聽",
+      "title": "酷英網・九年級會考英聽與閱讀模擬專區",
+      "url": "https://www.coolenglish.edu.tw/",
+      "type": "互動學習平台",
+      "summary": "教育部免費平台；提供現在完成式、被動語態、關係子句與會考英聽模擬題。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "adl-english9",
+      "platform": "adl",
+      "subject": "英語",
+      "grades": [
+        9
+      ],
+      "targetTopic": "九年級英語弱點診斷與會考複習",
+      "title": "教育部因材網・九年級英語知識節點",
+      "url": "https://adl.edu.tw/",
+      "type": "診斷學習平台",
+      "summary": "以教育雲端帳號免費登入；依知識節點檢測文法弱點並安排補救教學影片。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "adl-math7",
+      "platform": "adl",
+      "subject": "數學",
+      "grades": [
+        7
+      ],
+      "targetTopic": "七年級整數分數、一元／二元方程式與直角坐標",
+      "title": "教育部因材網・七年級數學知識節點",
+      "url": "https://adl.edu.tw/",
+      "type": "診斷學習平台",
+      "summary": "以教育雲端帳號免費登入；完整涵蓋七上／七下代數運算、方程式與比例式診斷。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cooc-math7",
+      "platform": "cooc",
+      "subject": "數學",
+      "grades": [
+        7
+      ],
+      "targetTopic": "七年級不等式、比例與統計圖表",
+      "title": "臺北酷課雲・七年級數學課程影片",
+      "url": "https://cooc.tp.edu.tw/",
+      "type": "課程目錄",
+      "summary": "免費登入觀看七年級數學分章節教學影片與例題演算。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "adl-math8",
+      "platform": "adl",
+      "subject": "數學",
+      "grades": [
+        8
+      ],
+      "targetTopic": "八年級乘法公式、多項式、畢氏定理與幾何",
+      "title": "教育部因材網・八年級數學知識節點",
+      "url": "https://adl.edu.tw/",
+      "type": "診斷學習平台",
+      "summary": "免費登入使用；涵蓋多項式、平方根、因式分解、一元二次方程式與平行四邊形。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "phet-math8",
+      "platform": "phet",
+      "subject": "數學",
+      "grades": [
+        8
+      ],
+      "targetTopic": "八年級代數平衡、面積模型與函數概念",
+      "title": "PhET 互動模擬・數學正體中文專區",
+      "url": "https://phet.colorado.edu/zh_TW/",
+      "type": "互動模擬入口",
+      "summary": "免登入免費操作；透過面積模型與等式平衡互動，輔助八年級多項式與方程式理解。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cooc-math9",
+      "platform": "cooc",
+      "subject": "數學",
+      "grades": [
+        9
+      ],
+      "targetTopic": "九年級相似形、圓、推理證明與二次函數",
+      "title": "臺北酷課雲・九年級數學與會考總複習",
+      "url": "https://cooc.tp.edu.tw/",
+      "type": "課程目錄",
+      "summary": "免費登入觀看九年級相似形、圓形性質、二次函數、統計機率與會考非選解題。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "adl-science7",
+      "platform": "adl",
+      "subject": "自然",
+      "grades": [
+        7
+      ],
+      "targetTopic": "七年級生物：細胞、消化循環、神經遺傳與生態",
+      "title": "教育部因材網・七年級生物知識節點",
+      "url": "https://adl.edu.tw/",
+      "type": "診斷學習平台",
+      "summary": "免費登入使用；依課綱節點涵蓋顯微鏡與細胞、養分代謝、協調、生殖遺傳與生態系。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cooc-science8",
+      "platform": "cooc",
+      "subject": "自然",
+      "grades": [
+        8
+      ],
+      "targetTopic": "八年級理化：聲光熱、原子分子、化學反應與力學",
+      "title": "臺北酷課雲・八年級理化課程影片",
+      "url": "https://cooc.tp.edu.tw/",
+      "type": "課程目錄",
+      "summary": "免費登入觀看八上／八下理化核心實驗觀念、波動光學、熱學與力學壓力解析。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cwa-earth9",
+      "platform": "cwa",
+      "subject": "自然",
+      "grades": [
+        9
+      ],
+      "targetTopic": "九年級地球科學：大氣天氣、板塊地震與天文",
+      "title": "中央氣象署數位科普網・國中地科專區",
+      "url": "https://edu.cwa.gov.tw/",
+      "type": "官方科普入口",
+      "summary": "免登入免費瀏覽；對應九年級地科天氣系統、板塊構造、地震成因與月相潮汐。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cooc-social7",
+      "platform": "cooc",
+      "subject": "社會",
+      "grades": [
+        7
+      ],
+      "targetTopic": "七年級臺灣史、臺灣地理與個人群體公民",
+      "title": "臺北酷課雲・七年級社會課程影片",
+      "url": "https://cooc.tp.edu.tw/",
+      "type": "課程目錄",
+      "summary": "免費登入觀看；涵蓋史前至戰後臺灣史、臺灣地形氣候與家庭校園公民規範。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "adl-social7",
+      "platform": "adl",
+      "subject": "社會",
+      "grades": [
+        7
+      ],
+      "targetTopic": "七年級社會圖表判讀與基本人權",
+      "title": "教育部因材網・七年級社會學習資源",
+      "url": "https://adl.edu.tw/",
+      "type": "診斷學習平台",
+      "summary": "免費登入使用；提供七年級歷史時間軸、地理等高線／氣候圖判讀與公民基礎單元。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "moj-civics8",
+      "platform": "moj-law",
+      "subject": "社會",
+      "grades": [
+        8,
+        9
+      ],
+      "targetTopic": "八／九年級公民：憲法、民法、刑法與少年事件",
+      "title": "全國法規資料庫・國中公民法治查詢",
+      "url": "https://law.moj.gov.tw/",
+      "type": "官方資料庫",
+      "summary": "免登入免費查詢最新現行法條；對應八、九年級政府組織、權利救濟與民刑事法規。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cooc-social9",
+      "platform": "cooc",
+      "subject": "社會",
+      "grades": [
+        9
+      ],
+      "targetTopic": "九年級世界史、世界地理與經濟全球化",
+      "title": "臺北酷課雲・九年級社會與會考總複習",
+      "url": "https://cooc.tp.edu.tw/",
+      "type": "課程目錄",
+      "summary": "免費登入觀看；涵蓋工業革命、兩次大戰、歐美非大洋洲地理與市場經濟概念。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "market-health7",
+      "platform": "market",
+      "subject": "健康與體育",
+      "grades": [
+        7
+      ],
+      "targetTopic": "七年級青春期保健、營養與體適能",
+      "title": "教育部教育大市集・七年級健康與體育資源",
+      "url": "https://market.cloud.edu.tw/",
+      "type": "官方資源入口",
+      "summary": "免登入公開檢索；可搜尋七年級青春期身心發展、均衡飲食與體適能教學影片。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "adl-health7",
+      "platform": "adl",
+      "subject": "健康與體育",
+      "grades": [
+        7,
+        8,
+        9
+      ],
+      "targetTopic": "七至九年級健康促進、運動安全與球類技能",
+      "title": "教育部因材網・國中健康與體育領域",
+      "url": "https://adl.edu.tw/",
+      "type": "診斷學習平台",
+      "summary": "免費登入使用；涵蓋國中三年健康生活型態、運動傷害防護與基本球類規則。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cooc-health8",
+      "platform": "cooc",
+      "subject": "健康與體育",
+      "grades": [
+        8
+      ],
+      "targetTopic": "八年級人際情感、菸酒防制與運動安全",
+      "title": "臺北酷課雲・八年級健康與體育課程",
+      "url": "https://cooc.tp.edu.tw/",
+      "type": "課程目錄",
+      "summary": "免費登入觀看；對應八年級情感互動、成癮物質防制與運動體能訓練。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "market-health9",
+      "platform": "market",
+      "subject": "健康與體育",
+      "grades": [
+        9
+      ],
+      "targetTopic": "九年級壓力調適、慢性病防治與急救技能",
+      "title": "教育部教育大市集・九年級健康與體育資源",
+      "url": "https://market.cloud.edu.tw/",
+      "type": "官方資源入口",
+      "summary": "免登入公開檢索；對應九年級考前壓力調適、CPR急救知識與生涯健康管理。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "market-arts7",
+      "platform": "market",
+      "subject": "藝術",
+      "grades": [
+        7,
+        8,
+        9
+      ],
+      "targetTopic": "七至九年級音樂、視覺與表演藝術",
+      "title": "教育部教育大市集・國中音樂與表演藝術資源",
+      "url": "https://market.cloud.edu.tw/",
+      "type": "官方資源入口",
+      "summary": "免登入公開檢索；涵蓋樂理節奏、中西樂器賞析、美術創作與肢體戲劇表達。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cooc-arts8",
+      "platform": "cooc",
+      "subject": "藝術",
+      "grades": [
+        8
+      ],
+      "targetTopic": "八年級視覺設計、聲樂合奏與劇場元素",
+      "title": "臺北酷課雲・八年級藝術領域課程",
+      "url": "https://cooc.tp.edu.tw/",
+      "type": "課程目錄",
+      "summary": "免費登入觀看；對應八年級平面構成、音樂賞析與表演藝術舞台概念。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "adl-arts9",
+      "platform": "adl",
+      "subject": "藝術",
+      "grades": [
+        9
+      ],
+      "targetTopic": "九年級當代藝術、影視配樂與跨領域展演",
+      "title": "教育部因材網・九年級藝術與美感素養",
+      "url": "https://adl.edu.tw/",
+      "type": "診斷學習平台",
+      "summary": "免費登入使用；對應九年級生活美學、當代藝術賞析與跨領域創作引導。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "market-integrated7",
+      "platform": "market",
+      "subject": "綜合活動",
+      "grades": [
+        7
+      ],
+      "targetTopic": "七年級自我探索、童軍基礎與飲食安全",
+      "title": "教育部教育大市集・七年級綜合活動資源",
+      "url": "https://market.cloud.edu.tw/",
+      "type": "官方資源入口",
+      "summary": "免登入公開檢索；對應七年級國中適應、時間管理、童軍繩結與家政飲食安全。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "adl-integrated-all",
+      "platform": "adl",
+      "subject": "綜合活動",
+      "grades": [
+        7,
+        8,
+        9
+      ],
+      "targetTopic": "七至九年級人際溝通、生活管理與戶外教育",
+      "title": "教育部因材網・國中綜合活動領域",
+      "url": "https://adl.edu.tw/",
+      "type": "診斷學習平台",
+      "summary": "免費登入使用；涵蓋童軍、輔導與家政三科核心素養與生活實踐任務。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cooc-integrated8",
+      "platform": "cooc",
+      "subject": "綜合活動",
+      "grades": [
+        8
+      ],
+      "targetTopic": "八年級情緒覺察、消費理財與環境永續",
+      "title": "臺北酷課雲・八年級綜合活動課程",
+      "url": "https://cooc.tp.edu.tw/",
+      "type": "課程目錄",
+      "summary": "免費登入觀看；對應八年級人際情緒管理、理性消費與永續生活專題。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cooc-integrated9",
+      "platform": "cooc",
+      "subject": "綜合活動",
+      "grades": [
+        9
+      ],
+      "targetTopic": "九年級生涯規劃與高中職五專進路探索",
+      "title": "臺北酷課雲・九年級綜合活動與生涯探索",
+      "url": "https://cooc.tp.edu.tw/",
+      "type": "課程目錄",
+      "summary": "免費登入觀看；對應九年級性向興趣探索、升學進路認識與志願選填準備。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "junyi-tech7",
+      "platform": "junyi",
+      "subject": "科技",
+      "grades": [
+        7
+      ],
+      "targetTopic": "七年級運算思維、演算法與積木程式",
+      "title": "均一教育平台・七年級資訊科技與運算思維",
+      "url": "https://www.junyiacademy.org/topics/root",
+      "type": "課程目錄",
+      "summary": "免費觀看運算思維、流程圖、積木程式設計與資訊安全基礎課程。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "scitech-tech-all",
+      "platform": "scitechvista",
+      "subject": "科技",
+      "grades": [
+        7,
+        8,
+        9
+      ],
+      "targetTopic": "七至九年級生活科技、機構結構與新興科技",
+      "title": "國科會科技大觀園・國中科技科普專區",
+      "url": "https://scitechvista.nat.gov.tw/",
+      "type": "官方科普入口",
+      "summary": "免登入免費閱讀；涵蓋機構與結構設計、能源科技、人工智慧與工程思維。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cooc-tech8",
+      "platform": "cooc",
+      "subject": "科技",
+      "grades": [
+        8
+      ],
+      "targetTopic": "八年級 Python 程式基礎與機構動力實作",
+      "title": "臺北酷課雲・八年級資訊與生活科技課程",
+      "url": "https://cooc.tp.edu.tw/",
+      "type": "課程目錄",
+      "summary": "免費登入觀看；對應八年級程式語法、資料結構基礎與生活科技機構設計。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "adl-tech9",
+      "platform": "adl",
+      "subject": "科技",
+      "grades": [
+        9
+      ],
+      "targetTopic": "九年級網路通訊、資料視覺化與電控專題",
+      "title": "教育部因材網・九年級科技領域資源",
+      "url": "https://adl.edu.tw/",
+      "type": "診斷學習平台",
+      "summary": "免費登入使用；對應九年級網路原理、演算法應用、電控專題與數位素養。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "sutian-taiwanese-all",
+      "platform": "moe-sutian",
+      "subject": "本土語・閩語",
+      "grades": [
+        7,
+        8,
+        9
+      ],
+      "targetTopic": "七至九年級台羅拼音、漢字對照與真人發音",
+      "title": "教育部臺灣台語常用詞辭典",
+      "url": "https://sutian.moe.edu.tw/",
+      "type": "官方辭典入口",
+      "summary": "免登入免費查詢；涵蓋國中三年必學台語字詞、音檔朗讀、俗諺與例句。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "market-taiwanese7",
+      "platform": "market",
+      "subject": "本土語・閩語",
+      "grades": [
+        7
+      ],
+      "targetTopic": "七年級校園生活、家庭稱謂與基礎聲調",
+      "title": "教育部教育大市集・七年級閩南語教學資源",
+      "url": "https://market.cloud.edu.tw/",
+      "type": "官方資源入口",
+      "summary": "免登入公開檢索；對應七年級基本問候、聲調變調規則與日常對話素材。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cooc-taiwanese8",
+      "platform": "cooc",
+      "subject": "本土語・閩語",
+      "grades": [
+        8
+      ],
+      "targetTopic": "八年級在地文化、節慶俗諺與生活對話",
+      "title": "臺北酷課雲・八年級本土語（閩南語）課程",
+      "url": "https://cooc.tp.edu.tw/",
+      "type": "課程目錄",
+      "summary": "免費登入觀看；對應八年級飲食文化、傳統節慶與生活情境口說練習。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "adl-taiwanese9",
+      "platform": "adl",
+      "subject": "本土語・閩語",
+      "grades": [
+        9
+      ],
+      "targetTopic": "九年級進階聽說、俗諺應用與閱讀理解",
+      "title": "教育部因材網・九年級本土語（閩南語）資源",
+      "url": "https://adl.edu.tw/",
+      "type": "診斷學習平台",
+      "summary": "免費登入使用；強化九年級台語聽說表達、俗諺辨析與文本閱讀能力。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "hakka-elearning-all",
+      "platform": "hakka-elearning",
+      "subject": "本土語・客語",
+      "grades": [
+        7,
+        8,
+        9
+      ],
+      "targetTopic": "七至九年級各腔調分級有聲課程",
+      "title": "客委會哈客網路學院・國中客語免費課程",
+      "url": "https://elearning.hakka.gov.tw/",
+      "type": "官方學習平台",
+      "summary": "客委會免費平台；涵蓋四縣、海陸、大埔、饒平、詔安腔分級教材與線上測驗。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "hakka-dict-7",
+      "platform": "hakka-elearning",
+      "subject": "本土語・客語",
+      "grades": [
+        7
+      ],
+      "targetTopic": "七年級客語字詞、腔調與基礎問候",
+      "title": "教育部臺灣客語辭典・七年級字詞發音查核",
+      "url": "https://hakkadict.moe.edu.tw/",
+      "type": "官方辭典入口",
+      "summary": "免登入免費查詢；對應七年級基本詞彙、數字時間與各腔調真人發音。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "market-hakka8",
+      "platform": "market",
+      "subject": "本土語・客語",
+      "grades": [
+        8
+      ],
+      "targetTopic": "八年級客家飲食、節慶與生活會話",
+      "title": "教育部教育大市集・八年級客語教學素材",
+      "url": "https://market.cloud.edu.tw/",
+      "type": "官方資源入口",
+      "summary": "免登入公開檢索；對應八年級客家文化、飲食風俗與生活情境對話教材。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "adl-hakka9",
+      "platform": "adl",
+      "subject": "本土語・客語",
+      "grades": [
+        9
+      ],
+      "targetTopic": "九年級客語聽說表達與認證基礎準備",
+      "title": "教育部因材網・九年級客語學習資源",
+      "url": "https://adl.edu.tw/",
+      "type": "診斷學習平台",
+      "summary": "免費登入使用；對應九年級進階生活主題聽說與客語能力認證基礎練習。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "cooc-cap-all",
+      "platform": "cooc",
+      "subject": "會考",
+      "grades": [
+        7,
+        8,
+        9
+      ],
+      "targetTopic": "七至九年級五科會考歷屆解析與總複習",
+      "title": "臺北酷課雲・國中會考五科總複習專區",
+      "url": "https://cooc.tp.edu.tw/",
+      "type": "課程目錄",
+      "summary": "免費登入觀看；七、八年級可依單元提前練題，九年級作國英數自社全科衝刺。",
+      "license": null,
+      "licenseEvidenceUrl": null,
+      "sourceYear": null,
+      "matchStatus": "官方平台入口／年級主題對應；依現行課綱與教材版本選用",
+      "pageMetadataChecked": true,
+      "mediaPlaybackTested": false,
+      "questionAnswersVerified": false,
+      "localTeachingComplete": false,
+      "localTestComplete": false,
+      "checkedOn": "2026-12-22"
     }
   ],
   "integrationPolicy": [

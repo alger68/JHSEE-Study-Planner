@@ -194,7 +194,7 @@ jobs:
                   assert len(lower)==3 and sum(c['readySections'] for c in lower)==29
                   assert all(c['readySections']==len(c['sections']) for c in lower)
                   assert all(u['schoolYear']==114 and u['semester'] in (1,2) for u in data['units'] if u.get('historicalAdoption'))
-                  assert len(data['freeResources']['resources'])==29
+                  assert len(data['freeResources']['resources'])==75
                   assert all(not r['localTeachingComplete'] and not r['localTestComplete'] for r in data['freeResources']['resources'])
                   assert data['atlas']['statistics']['sourceCount']==146
                   assert data['atlas']['adoptionPolicy']['currentYearReplacement'] is False
@@ -205,7 +205,7 @@ jobs:
                   with urllib.request.urlopen(base,timeout=25) as r:
                       planner=r.read().decode('utf-8')
                   assert 'js/app.js' in planner, 'Planner entry not preserved'
-                  print('LIVE_VERIFIED',json.dumps({'url':notes,'version':data['appVersion'],'units':len(data['units']),'fixedQuestions':sum(len(u['quiz']) for u in data['units']),'catalog':data['catalogCompletion'],'sourceCount':146,'externalResources':29,'biologySectionsReady':22,'mathSectionsReady':31,'adopted114MathSections':29,'verifiedNumberedSections':105,'examSessionRepair':True,'plannerEntry':'preserved','commit':os.environ['GITHUB_SHA']},ensure_ascii=False))
+                  print('LIVE_VERIFIED',json.dumps({'url':notes,'version':data['appVersion'],'units':len(data['units']),'fixedQuestions':sum(len(u['quiz']) for u in data['units']),'catalog':data['catalogCompletion'],'sourceCount':146,'externalResources':75,'biologySectionsReady':22,'mathSectionsReady':31,'adopted114MathSections':29,'verifiedNumberedSections':105,'examSessionRepair':True,'plannerEntry':'preserved','commit':os.environ['GITHUB_SHA']},ensure_ascii=False))
                   break
               except Exception as error:
                   if attempt==11:raise
