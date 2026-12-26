@@ -29,9 +29,13 @@ test('all 11 junior-high subjects x 3 grades (7, 8, 9) have printable units and 
   }
 });
 
-test('PrintCenterUI renders all 11 subjects and builds all 4 print modes cleanly', () => {
-  const html = PrintCenterUI.render(D, new URLSearchParams('g=all&s=all'));
+test('PrintCenterUI renders all 11 subjects, linked courses/exam banks, and all 4 print modes with school answer grid', () => {
+  const html = PrintCenterUI.render(D, new URLSearchParams('g=8&s=science'));
   assert.ok(html.includes('data-print-center'));
+  assert.ok(html.includes('data-pc-linked'));
+  assert.ok(html.includes('https://exam.naer.edu.tw/'));
+  assert.ok(html.includes('https://cap.rcpet.edu.tw/examination.html'));
+  assert.ok(html.includes('#/papers?g=8'));
   for (const subj of D.subjects) {
     assert.ok(html.includes(subj.name), `Missing subject button: ${subj.name}`);
   }
@@ -41,10 +45,19 @@ test('PrintCenterUI renders all 11 subjects and builds all 4 print modes cleanly
     D.units.find((u) => u.subject === 'hakka' && u.grade === 9),
   ];
   for (const mode of ['exam', 'answer', 'both', 'notes_exam']) {
-    const out = PrintCenterUI.buildPrintableHtml(D, picked, { mode, perUnit: '2', title: '自訂跨科考卷' });
+    const out = PrintCenterUI.buildPrintableHtml(D, picked, {
+      mode,
+      layout: 'two-col',
+      perUnit: '2',
+      title: '自訂跨科考卷',
+    });
     assert.ok(out.includes('自訂跨科考卷'));
     assert.ok(out.includes('班級：'));
-    if (mode === 'exam') assert.ok(!out.includes('pc-ans-box'));
+    assert.ok(out.includes('pc-answer-grid'));
+    if (mode === 'exam') {
+      assert.ok(!out.includes('pc-ans-box'));
+      assert.ok(out.includes('pc-two-col'));
+    }
     if (mode === 'answer' || mode === 'both') assert.ok(out.includes('pc-ans-box'));
     if (mode === 'notes_exam') assert.ok(out.includes('pc-concept-box'));
   }

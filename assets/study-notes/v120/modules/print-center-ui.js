@@ -8,11 +8,27 @@
     subject: 'all',
     query: '',
     mode: 'exam', // 'exam' | 'answer' | 'both' | 'notes_exam'
+    layout: 'two-col', // 'two-col' (學校段考雙欄＋答案格) | 'single-col' (大字單欄)
     perUnit: 'all', // 'all' | '4' | '2'
     title: '',
     selected: new Set(),
     showSelectedOnly: false,
   };
+
+  const OFFICIAL_EXAM_BANKS = [
+    {
+      title: '全國中小學題庫網（國家教育研究院官方）',
+      desc: '全台各縣市國中 7–9 年級全科目、歷屆段考原卷＋答案免費下載列印',
+      url: 'https://exam.naer.edu.tw/',
+      external: true,
+    },
+    {
+      title: '國中教育會考歷屆試題（臺師大心測中心）',
+      desc: '103～115 年完整會考各科原卷、英聽音檔、寫作範本免費列印',
+      url: 'https://cap.rcpet.edu.tw/examination.html',
+      external: true,
+    },
+  ];
 
   function esc(v) {
     return String(v == null ? '' : v)
@@ -71,9 +87,33 @@
     `;
   }
 
+  function buildAnswerGridHtml(answers, fillAnswers) {
+    if (!answers.length) return '';
+    const cols = 10;
+    const rows = [];
+    for (let i = 0; i < answers.length; i += cols) {
+      const slice = answers.slice(i, i + cols);
+      const pad = cols - slice.length;
+      const ths = slice.map((_, idx) => `<th>${i + idx + 1}</th>`).join('') + '<th></th>'.repeat(pad);
+      const tds =
+        slice.map((ans) => `<td>${fillAnswers ? esc(ans) : ''}</td>`).join('') + '<td></td>'.repeat(pad);
+      rows.push(`<tr>${ths}</tr><tr>${tds}</tr>`);
+    }
+    const label = fillAnswers
+      ? `📖 參考答案速查總表（共 ${answers.length} 題）`
+      : `✏️ 答案填答欄（請將第 1～${answers.length} 題答案代號填入下格）`;
+    return `
+      <div class="pc-answer-grid">
+        <div class="pc-answer-grid-title">${label}</div>
+        <table class="pc-answer-table"><tbody>${rows.join('')}</tbody></table>
+      </div>
+    `;
+  }
+
   function buildPrintableHtml(D, pickedUnits, options) {
     const sMap = subjectNameMap(D);
     const mode = options.mode || 'exam';
+    const layout = options.layout || 'two-col';
     const perUnit = options.perUnit || 'all';
     const customTitle = (options.title || '').trim() || '永和國中・知識小站 自選章節評量卷';
     const modeLabels = {
@@ -83,7 +123,15 @@
       notes_exam: '章節重點＋測驗卷',
     };
 
-    const totalQs = pickedUnits.reduce((sum, u) => sum + unitQuestions(u, perUnit).length, 0);
+    const flatAnswers = [];
+    pickedUnits.forEach((u) => {
+      unitQuestions(u, perUnit).forEach((q) => {
+        const opts = Array.isArray(q.options) ? q.options : [];
+        const ansIdx = opts.findIndex((o) => o.id === q.answer);
+        flatAnswers.push(ansIdx >= 0 ? LETTERS[ansIdx] : '?');
+      });
+    });
+    const totalQs = flatAnswers.length;
     const scopeSummary = pickedUnits
       .map((u) => `${u.grade}${Number(u.semester) === 2 ? '下' : '上'} ${sMap[u.subject] || u.subject}《${u.title}》`)
       .join('、');
@@ -104,7 +152,8 @@
 
     function renderQuestionsPart(showAnswers, includeNotes) {
       let qNo = 0;
-      return pickedUnits
+      const bodyClass = layout === 'two-col' && !includeNotes ? 'pc-exam-body pc-two-col' : 'pc-exam-body';
+      const inner = pickedUnits
         .map((u) => {
           const qs = unitQuestions(u, perUnit);
           const sName = sMap[u.subject] || u.subject;
@@ -148,25 +197,105 @@
           return header + notesHtml + qsHtml;
         })
         .join('');
+      return `<div class="${bodyClass}">${inner}</div>`;
     }
 
     if (mode === 'exam') {
-      return examHead(modeLabels.exam) + renderQuestionsPart(false, false);
+      return examHead(modeLabels.exam) + buildAnswerGridHtml(flatAnswers, false) + renderQuestionsPart(false, false);
     }
     if (mode === 'answer') {
-      return examHead(modeLabels.answer) + renderQuestionsPart(true, false);
+      return examHead(modeLabels.answer) + buildAnswerGridHtml(flatAnswers, true) + renderQuestionsPart(true, false);
     }
     if (mode === 'notes_exam') {
-      return examHead(modeLabels.notes_exam) + renderQuestionsPart(false, true);
+      return examHead(modeLabels.notes_exam) + buildAnswerGridHtml(flatAnswers, false) + renderQuestionsPart(false, true);
     }
     // both
     return (
       examHead('學生測驗卷') +
+      buildAnswerGridHtml(flatAnswers, false) +
       renderQuestionsPart(false, false) +
       `<div class="pc-page-break"></div>` +
       examHead('參考解答與詳解') +
+      buildAnswerGridHtml(flatAnswers, true) +
       renderQuestionsPart(true, false)
     );
+  }
+
+  function renderLinkedResources(D, sMap) {
+    const allRes = (D.freeResources && Array.isArray(D.freeResources.resources)) ? D.freeResources.resources : [];
+    const subjName = state.subject === 'all' ? null : (sMap[state.subject] || state.subject);
+    const matched = allRes.filter((r) => {
+      if (subjName && r.subject !== subjName) return false;
+      if (state.grade !== 'all' && Array.isArray(r.grades) && !r.grades.includes(Number(state.grade))) return false;
+      return true;
+    });
+    const shownCourses = matched.slice(0, 5);
+    const gradeTag = state.grade === 'all' ? '7–9 年級' : `${state.grade} 年級`;
+    const subjTag = subjName || '全部 11 科';
+    const paperHref = state.grade === 'all' ? '#/papers?g=7' : `#/papers?g=${encodeURIComponent(state.grade)}`;
+    const resParams = [];
+    if (state.grade !== 'all') resParams.push(`g=${encodeURIComponent(state.grade)}`);
+    if (subjName) resParams.push(`s=${encodeURIComponent(subjName)}`);
+    const resHref = resParams.length ? `#/resources?${resParams.join('&')}` : '#/resources';
+
+    const courseCards = shownCourses.length
+      ? shownCourses
+          .map(
+            (r) => `
+          <a class="pc-link-card" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">
+            <div>
+              <strong>${esc(r.title)}</strong>
+              <small>${esc(r.platform || '')}・${esc(r.subject || '')}${Array.isArray(r.grades) ? `・${r.grades.join('/')}年級` : ''}</small>
+            </div>
+            <span class="pc-link-arrow">去上課 ↗</span>
+          </a>`,
+          )
+          .join('')
+      : `<p class="pc-linked-desc">點下方按鈕開啟完整 75 筆免費教學課程總表。</p>`;
+
+    const examCards = [
+      ...OFFICIAL_EXAM_BANKS.map(
+        (b) => `
+        <a class="pc-link-card" href="${esc(b.url)}" target="_blank" rel="noopener noreferrer">
+          <div>
+            <strong>${esc(b.title)}</strong>
+            <small>${esc(b.desc)}</small>
+          </div>
+          <span class="pc-link-arrow">印真題 ↗</span>
+        </a>`,
+      ),
+      `<a class="pc-link-card" href="${paperHref}">
+        <div>
+          <strong>永和國中歷屆段考原卷與逐題詳解（站內 40 份）</strong>
+          <small>對應 ${esc(gradeTag)} 歷屆段考原題本連結與原創逐題解析</small>
+        </div>
+        <span class="pc-link-arrow">看詳解 →</span>
+      </a>`,
+    ].join('');
+
+    return `
+      <section class="pc-panel" data-pc-linked>
+        <div class="pc-label">🎓 延伸免費上課課程＆官方真題考卷（依目前篩選：${esc(gradeTag)}・${esc(subjTag)}）</div>
+        <div class="pc-linked-grid">
+          <div class="pc-linked-box">
+            <h3>📺 免費線上課程（不會寫先看影片）</h3>
+            <p class="pc-linked-desc">已自動帶出符合「${esc(gradeTag)}・${esc(subjTag)}」的官方免費課程（共 ${matched.length} 筆可選）：</p>
+            <div class="pc-linked-list">
+              ${courseCards}
+              <a class="pc-link-card" href="${resHref}">
+                <div><strong>查看全部 ${matched.length} 筆免費課程資源</strong><small>均一、酷課雲、因材網、酷英網、學習吧、PhET 等</small></div>
+                <span class="pc-link-arrow">全部 →</span>
+              </a>
+            </div>
+          </div>
+          <div class="pc-linked-box">
+            <h3>📄 免費官方真題考卷（加練學校段考＆會考）</h3>
+            <p class="pc-linked-desc">本站 4,578 題寫完想再刷全台學校真實段考原卷或歷屆會考，直接點這裡免費印：</p>
+            <div class="pc-linked-list">${examCards}</div>
+          </div>
+        </div>
+      </section>
+    `;
   }
 
   function render(D, params) {
@@ -225,6 +354,13 @@
       .map(([v, lbl]) => `<button type="button" class="pc-pill${state.mode === v ? ' on' : ''}" data-pc-mode="${v}">${lbl}</button>`)
       .join('');
 
+    const layoutBtns = [
+      ['two-col', '📰 學校段考雙欄（省紙＋答案格）'],
+      ['single-col', '📄 單欄大字版（旁留算式空間）'],
+    ]
+      .map(([v, lbl]) => `<button type="button" class="pc-pill${state.layout === v ? ' on' : ''}" data-pc-layout="${v}">${lbl}</button>`)
+      .join('');
+
     const perUnitBtns = [
       ['all', '每單元全印（6題）'],
       ['4', '每單元 4 題'],
@@ -269,8 +405,9 @@
 
           <div class="pc-controls-grid">
             <div>
-              <div class="pc-label">3. 選擇考卷模式</div>
+              <div class="pc-label">3. 選擇考卷模式與版型</div>
               <div class="pc-row">${modeBtns}</div>
+              <div class="pc-row" style="margin-top:8px">${layoutBtns}</div>
             </div>
             <div>
               <div class="pc-label">4. 每單元題數＆自訂考卷抬頭</div>
@@ -279,6 +416,8 @@
             </div>
           </div>
         </section>
+
+        ${renderLinkedResources(D, sMap)}
 
         <section class="pc-panel">
           <div class="pc-row" style="justify-content:space-between;margin-bottom:8px">
@@ -330,6 +469,12 @@
     mainEl.querySelectorAll('[data-pc-mode]').forEach((b) => {
       b.addEventListener('click', () => {
         state.mode = b.getAttribute('data-pc-mode');
+        rerender();
+      });
+    });
+    mainEl.querySelectorAll('[data-pc-layout]').forEach((b) => {
+      b.addEventListener('click', () => {
+        state.layout = b.getAttribute('data-pc-layout');
         rerender();
       });
     });
@@ -400,6 +545,7 @@
         }
         sheet.innerHTML = buildPrintableHtml(D, picked, {
           mode: state.mode,
+          layout: state.layout,
           perUnit: state.perUnit,
           title: state.title,
         });
