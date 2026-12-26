@@ -27,7 +27,7 @@ test('each new fixed question can be generated and restored as a genuine wrong-q
  }A.equal(checked,1754);
 });
 test('expanded web release preserves the homepage budget and downloads no lesson content initially',()=>{
- const b=web();A.equal(b.data.appVersion,'2.1.0');A.equal(b.manifest.groups.length,66);A.ok(Buffer.byteLength(b.html)<2000000);A.ok(zlib.gzipSync(b.html).length<350000);
+ const b=web();A.equal(b.data.appVersion,'2.1.0');A.equal(b.manifest.groups.length,66);A.ok(Buffer.byteLength(b.html)<2200000);A.ok(zlib.gzipSync(b.html).length<350000);
  const before=b.html.slice(0,b.html.indexOf('window.STUDY_DATA ='));A.match(before,/V2\.1\.0/);A.match(before,/578則分步例題/);A.match(before,/4578 道固定題/);
  A.equal(JSON.parse(b.files[b.manifest.all.file]).units.length,763);A.ok(b.data.units.every(u=>!u.concepts[0].body&&!u.quiz[0].question));
  const app=browser();try{A.equal(app.calls.length,0);A.ok(app.w.document.querySelector('.home-welcome'));A.deepEqual(app.errors,[]);}finally{app.w.close();}

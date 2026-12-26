@@ -533,9 +533,26 @@
 
     const printBtn = mainEl.querySelector('#pc-do-print');
     if (printBtn) {
-      printBtn.addEventListener('click', () => {
+      printBtn.addEventListener('click', async () => {
         const picked = (D.units || []).filter((u) => state.selected.has(u.id));
         if (picked.length === 0) return;
+        const origText = printBtn.textContent;
+        if (root.StudyContent && typeof root.StudyContent.ensure === 'function') {
+          try {
+            printBtn.disabled = true;
+            printBtn.textContent = '⏳ 正在載入選取章節題庫…';
+            await root.StudyContent.ensure(picked.map((u) => u.id));
+          } catch (_err) {
+            printBtn.disabled = false;
+            printBtn.textContent = origText;
+            if (typeof root.alert === 'function') {
+              root.alert('題庫載入失敗，請確認網路連線後再試一次。');
+            }
+            return;
+          }
+          printBtn.disabled = false;
+          printBtn.textContent = origText;
+        }
         let sheet = document.getElementById('pc-print-sheet');
         if (!sheet) {
           sheet = document.createElement('div');

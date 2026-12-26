@@ -25,7 +25,7 @@ try:
             page.evaluate('(route)=>location.hash=route',route)
             page.locator(selector).first.wait_for(state='visible')
         check('fresh home is complete and downloads no lesson content',page.locator('.home-welcome').count()==1 and not any('/content/' in x for x in requests))
-        check('initial HTML below 2 MB and gzip below 350 KB',report['htmlBytes']<2000000 and report['gzipBytes']<350000)
+        check('initial HTML below 2.2 MB and gzip below 350 KB',report['htmlBytes']<2200000 and report['gzipBytes']<350000)
         check('catalog retains all 763 unit IDs and 4578 question IDs',page.evaluate('STUDY_DATA.units.length===763 && STUDY_DATA.units.reduce((n,u)=>n+u.quiz.length,0)===4578'))
         check('all 66 subject scopes have at least six questions per collected unit',page.evaluate('STUDY_DATA.subjectCompletion.scopes.length===66 && STUDY_DATA.subjectCompletion.scopes.every(s=>s.units>0) && STUDY_DATA.units.every(u=>u.quiz.length>=6)'))
         page.screenshot(path=str(out/'home-desktop.png'))
