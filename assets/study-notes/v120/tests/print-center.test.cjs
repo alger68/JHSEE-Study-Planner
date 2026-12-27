@@ -33,8 +33,9 @@ test('PrintCenterUI renders all 11 subjects, linked courses/exam banks, and all 
   const html = PrintCenterUI.render(D, new URLSearchParams('g=8&s=science'));
   assert.ok(html.includes('data-print-center'));
   assert.ok(html.includes('data-pc-linked'));
-  assert.ok(html.includes('https://exam.naer.edu.tw/'));
+  assert.ok(html.includes('https://www.tcool.cc/'));
   assert.ok(html.includes('https://cap.rcpet.edu.tw/examination.html'));
+  assert.ok(html.includes('https://www.jhjhs.ntpc.edu.tw/'));
   assert.ok(html.includes('#/papers?g=8'));
   for (const subj of D.subjects) {
     assert.ok(html.includes(subj.name), `Missing subject button: ${subj.name}`);

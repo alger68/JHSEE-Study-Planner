@@ -17,15 +17,21 @@
 
   const OFFICIAL_EXAM_BANKS = [
     {
-      title: '全國中小學題庫網（國家教育研究院官方）',
-      desc: '全台各縣市國中 7–9 年級全科目、歷屆段考原卷＋答案免費下載列印',
-      url: 'https://exam.naer.edu.tw/',
+      title: '中小學題庫網 Tcool（全國國中段考免費下載）',
+      desc: '收錄全台各縣市國中 7–9 年級全科目、歷屆段考原卷與答案免費下載（原國教院題庫網已停用之替代）',
+      url: 'https://www.tcool.cc/',
       external: true,
     },
     {
-      title: '國中教育會考歷屆試題（臺師大心測中心）',
+      title: '國中教育會考歷屆試題（臺師大心測中心官方）',
       desc: '103～115 年完整會考各科原卷、英聽音檔、寫作範本免費列印',
       url: 'https://cap.rcpet.edu.tw/examination.html',
+      external: true,
+    },
+    {
+      title: '新北市立永和國中官網（教務處段考專區）',
+      desc: '永和國中官方網站與歷屆段考公告專區',
+      url: 'https://www.jhjhs.ntpc.edu.tw/',
       external: true,
     },
   ];
